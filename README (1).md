@@ -59,5 +59,10 @@ Pil TP4056'nın B+ ve B- pedlerine bağlı.
 **Dikkat:** Pil bağlıyken ESP32'nin USB girişine kablo takmayın. Kod yüklerken pilin + kablosunu ayırın. Şarj için sadece TP4056'nın girişi kullanılmalı.
 
 ## Fotoğraflar
+<img width="1536" height="2048" alt="image" src="https://github.com/user-attachments/assets/982b24e9-da1e-41b3-8893-7662baaf2237" />
+<img width="1536" height="2048" alt="image" src="https://github.com/user-attachments/assets/29fcf13a-5402-4004-b13d-1a46f6ab3703" />
+<img width="1536" height="2048" alt="image" src="https://github.com/user-attachments/assets/879a81b3-01c6-4779-8c3b-db75d4b525dd" />
+<img width="1536" height="2048" alt="image" src="https://github.com/user-attachments/assets/6d88a47f-40ca-495e-80f1-f1a2037ff0f8" />
+<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/e7d0bc9f-4fbf-4ab4-92bd-28246c00c176" />
 
-(fotoğraflar buraya gelecek)
+
